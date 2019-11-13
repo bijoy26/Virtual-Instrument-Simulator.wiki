@@ -6,6 +6,13 @@ Welcome to the Virtual-Instrument-Simulator wiki!
 
 1. Make the basic structure of layout saved in VIS_piano.zip
 
-1. Learn use of drawable for piano buttons Make the basic structure of layout saved in VIS_piano.zip
+2. Learn use of drawable for piano buttons Make the basic structure of layout saved in VIS_piano.zip
 
-1. Successfully added and tested demo audio library for piano module saved in VIS_piano_update2.zip
+3. Successfully added and tested demo audio library for piano module saved in VIS_piano_update2.zip
+
+## Physical Device Testing
+
+1. Updated project minSdkVersion from 28 to 24 for resolving compatibility issue
+
+2. Tested VIS_piano_update2.zip on physical device 'Samsung Galaxy J7 Core' and successfully checked basic navigation functionality of piano module.
+( Android Version: 7.0 , API Level : 24)
