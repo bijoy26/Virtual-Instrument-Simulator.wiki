@@ -1,9 +1,5 @@
-Welcome to the Virtual-Instrument-Simulator wiki!
+**Physical Dvice Testing:
 
-#  Activity Timestamps:
-
-## Piano Module Prototype
-1. Learn use of drawable for piano buttons
-1. Make the basic structure of layout saved in VIS_piano.zip
-1. Successfully added and tested demo audio library for piano module saved in VIS_piano_update2.zip 
-
+1. Updated project minSdkVersion from 28 to 24 for resolving compatibility issue
+2. Tested VIS_piano_update2.zip on physical device 'Samsung galaxy j7 core' and successfully checked basic navigation functionality of piano module.
+3.Version of the android was 7.0, Api was 24. 
