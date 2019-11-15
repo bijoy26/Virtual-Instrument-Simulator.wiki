@@ -14,9 +14,8 @@ Welcome to the Virtual-Instrument-Simulator wiki!
 4. Updated project minSdkVersion from 28 to 24 for resolving compatibility issue
 
 5. Tested VIS_piano_update2.zip on physical device 'Samsung Galaxy J7 Core' and successfully checked basic navigation functionality of piano module.
+
+
 6.Successfully installed VIS_piano_update2.zip on android device 'Samsung Galaxy J3' with the minimum SDK version 22 and checked the basic functionality.
-7. Upadate    VIS_piano_update2.zip  module with some additional features and renamed as "piano3" such as...
-     i. Added black key.
-     ii.  Added some extra button for different functionality. (exit, play, record, pause)
 
 ( Android Version: 7.0 , API Level : 24)
