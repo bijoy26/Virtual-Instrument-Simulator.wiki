@@ -16,4 +16,6 @@ Welcome to the Virtual-Instrument-Simulator wiki!
 
 1. Successfully tested VIS_piano_update2.zip on android device 'Samsung Galaxy J3' with the minimum SDK version 22 and checked the basic functionality.
 
+7.Tested VIS_piano updating some features and adding the exit button and checked the basic functionality.
+
 
