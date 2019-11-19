@@ -6,3 +6,6 @@
 11. Tested piano3_updated.zip on android device 'Samsung Galaxy J3'.
 12. Successfully Tested VIS_piano on android device 'Samsung galaxy j7' of the newly added exit button. 
 
+13. Update vis_piano_upadate5 with vis_piano_upadate6 with additional feature help button for tutorial.
+
+14. vis_piano_upadate6.zip is uploaded to repository.
