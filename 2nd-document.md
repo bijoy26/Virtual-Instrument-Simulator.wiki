@@ -7,3 +7,4 @@
 12. Successfully Tested VIS_piano on android device 'Samsung galaxy j7' of the newly added exit button. 
 13. Updated vis_piano_upadate5 with vis_piano_upadate6.zip with additional feature help button for tutorial.
 Pushed to repository.
+14. Added media recording buttons(play,record,stop,record library) and removed ActionBar on VIS_piano_update7.zip
