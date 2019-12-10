@@ -25,6 +25,7 @@ ii. Added some extra button for different functionality. (exit, play, record, pa
 1. Successfully Tested VIS_piano on android device 'Samsung galaxy j7' of the newly added exit button.
 1. Updated vis_piano_upadate5 with vis_piano_upadate6.zip with additional feature help button for tutorial. Pushed to repository.
 1. Added media recording buttons(play,record,stop,record library) and removed ActionBar on VIS_piano_update7.zip
-
-
+1. Challanges to overcome: 
+    1. Fix layout issue (App layout doesn't seem to work properly on emulator but on real device) 
+    1. Incorporate fragments to add sidebar for recording 
 
