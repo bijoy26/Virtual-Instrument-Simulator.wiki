@@ -1,1 +1,0 @@
-15.Tested VIS_piano_update8.zip on android device 'Samsung galaxy j7'. Layout displays fine and audio sounds different(heavier)
