@@ -28,4 +28,4 @@ ii. Added some extra button for different functionality. (exit, play, record, pa
 1. Challanges to overcome: 
     1. Fix layout issue (App layout doesn't seem to work properly on emulator but on real device) 
     1. Incorporate fragments to add sidebar for recording 
-
+1. Newly designed responsive layout on VIS_piano_update8.zip (works both on emulator and real device). Added 2 Octave audio samples for 24 notes.  
