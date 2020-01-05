@@ -31,4 +31,5 @@ ii. Added some extra button for different functionality. (exit, play, record, pa
 1. Newly designed responsive layout on VIS_piano_update8.zip (works both on emulator and real device). Added 2 Octave audio samples for 24 notes. 
 1. External Audio recorder is added in new intent and successfully tested on devices 
       * Samsung Galaxy j7(with SDK 23) and
-      * HUAWEI y7 (with SDK 27). 
+      * HUAWEI y7 (with SDK 27).
+1. Youtube tutorial videos added in help section and successfully tested on android device 'Samsung Galaxy j7(SDK 23).
